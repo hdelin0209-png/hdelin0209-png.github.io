@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AOY DESIGN — 项目总清单</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#f5f4f0;color:#1a1a1a;font-family:'PingFang SC','Microsoft YaHei',sans-serif;font-size:13px}
+header{background:#1a1a1a;color:#fff;padding:32px 40px;display:flex;align-items:flex-end;justify-content:space-between}
+header h1{font-size:18px;font-weight:400;letter-spacing:.15em}
+header p{font-size:11px;color:#666;letter-spacing:.1em}
+.stats{display:flex;gap:32px;margin:24px 40px}
+.stat{background:#fff;padding:16px 24px;flex:1;border-left:3px solid #1a1a1a}
+.stat .n{font-size:28px;font-weight:300}
+.stat .l{font-size:10px;letter-spacing:.15em;color:#888;margin-top:4px;text-transform:uppercase}
+.filters{padding:0 40px 16px;display:flex;gap:8px;flex-wrap:wrap}
+.f{background:#fff;border:1px solid #ddd;padding:6px 16px;font-size:11px;letter-spacing:.1em;cursor:pointer;transition:.2s}
+.f.active,.f:hover{background:#1a1a1a;color:#fff;border-color:#1a1a1a}
+table{width:calc(100% - 80px);margin:0 40px 60px;border-collapse:collapse;background:#fff}
+thead tr{border-bottom:2px solid #1a1a1a}
+thead th{padding:12px 16px;text-align:left;font-size:10px;letter-spacing:.15em;font-weight:600;text-transform:uppercase;color:#888}
+tbody tr{border-bottom:1px solid #eee;transition:.15s}
+tbody tr:hover{background:#f9f8f5}
+tbody tr.hidden{display:none}
+td{padding:13px 16px;vertical-align:middle}
+.num{color:#aaa;font-size:11px;width:32px}
+.name{font-size:13px;font-weight:500;letter-spacing:.03em}
+.cat{display:inline-block;padding:3px 10px;font-size:10px;letter-spacing:.1em;border-radius:2px}
+.cat-interior{background:#e8f0fe;color:#1a56db}
+.cat-landscape{background:#def7ec;color:#0e7a5a}
+.cat-edu{background:#fdf6b2;color:#7e5904}
+.cat-residential{background:#fce8e8;color:#9b1c1c}
+.status{display:inline-flex;align-items:center;gap:5px;font-size:11px}
+.dot{width:7px;height:7px;border-radius:50%;flex-shrink:0}
+.dot-online{background:#22c55e}
+.dot-offline{background:#f97316}
+.dot-removed{background:#94a3b8}
+.path{font-size:10px;color:#aaa;letter-spacing:.03em;max-width:320px;line-height:1.5}
+.count{font-size:12px;text-align:right}
+.enscape{font-size:10px;color:#b8965a}
+.section-head td{background:#f0ede8;font-size:10px;letter-spacing:.2em;font-weight:600;color:#888;text-transform:uppercase;padding:8px 16px}
+</style>
+</head>
+<body>
+
+<header>
+  <h1>AOY DESIGN — 全部项目清单</h1>
+  <p id="ts">2026-06-10</p>
+</header>
+
+<div class="stats">
+  <div class="stat"><div class="n">29</div><div class="l">已上线项目</div></div>
+  <div class="stat"><div class="n">13</div><div class="l">未上线（有内容）</div></div>
+  <div class="stat"><div class="n">42</div><div class="l">项目总计</div></div>
+  <div class="stat"><div class="n" id="img-total">—</div><div class="l">图片文件总计</div></div>
+</div>
+
+<div class="filters">
+  <button class="f active" data-f="all">全部</button>
+  <button class="f" data-f="online">✅ 已上线</button>
+  <button class="f" data-f="offline">📁 未上线</button>
+  <button class="f" data-f="interior">室内</button>
+  <button class="f" data-f="landscape">景观</button>
+  <button class="f" data-f="edu">文教</button>
+  <button class="f" data-f="residential">住宅</button>
+</div>
+
+<table>
+<thead>
+<tr>
+  <th style="width:40px">#</th>
+  <th>项目名称</th>
+  <th>分类</th>
+  <th>状态</th>
+  <th>图量</th>
+  <th>文件路径</th>
+</tr>
+</thead>
+<tbody id="tb">
+</tbody>
+</table>
+
+<script>
+const data = [
+  // ——— 已上线项目 ———
+  {no:'01',name:'洞天茶荟',cat:'interior',status:'online',total:'—',enc:0,path:'原始档案不在扫描范围内'},
+  {no:'02',name:'唐道613',cat:'interior',status:'online',total:'—',enc:0,path:'原始档案不在扫描范围内'},
+  {no:'03',name:'元宇宙展厅',cat:'interior',status:'online',total:'—',enc:0,path:'原始档案不在扫描范围内'},
+  {no:'04',name:'JFC',cat:'interior',status:'online',total:'—',enc:0,path:'原始档案不在扫描范围内'},
+  {no:'05',name:'CARRERA',cat:'interior',status:'online',total:'—',enc:0,path:'原始档案不在扫描范围内'},
+  {no:'06',name:'WINNERS',cat:'interior',status:'online',total:'—',enc:0,path:'原始档案不在扫描范围内'},
+  {no:'07',name:'BeneBaby国际学院',cat:'edu',status:'online',total:'—',enc:0,path:'原始档案不在扫描范围内'},
+  {no:'08',name:'Sami',cat:'interior',status:'online',total:'—',enc:0,path:'原始档案不在扫描范围内'},
+  {no:'09',name:'卓越花园',cat:'landscape',status:'online',total:'—',enc:0,path:'原始档案不在扫描范围内'},
+  {no:'10',name:'GRAGTA',cat:'interior',status:'online',total:'—',enc:0,path:'原始档案不在扫描范围内'},
+  {no:'11',name:'FV咖啡',cat:'interior',status:'online',total:'—',enc:0,path:'原始档案不在扫描范围内'},
+  {no:'12',name:'EZ托儿所',cat:'edu',status:'online',total:'—',enc:0,path:'原始档案不在扫描范围内'},
+  {no:'13',name:'她趣办公空间',cat:'interior',status:'online',total:164,enc:86,path:'D:\\AOY工作数据\\PM数据\\项目档案\\她趣'},
+  {no:'14',name:'优迅科技展厅',cat:'interior',status:'online',total:379,enc:39,path:'D:\\AOY工作数据\\PM数据\\项目档案\\优迅展厅'},
+  {no:'15',name:'北京章府宅邸',cat:'residential',status:'online',total:423,enc:303,path:'D:\\AOY工作数据\\PM数据\\项目档案\\北京章府\nD:\\项目文件汇总\\章府'},
+  {no:'16',name:'马记京京餐厅',cat:'interior',status:'online',total:42,enc:42,path:'D:\\AOY工作数据\\PM数据\\项目档案\\北京马记京京'},
+  {no:'17',name:'翔安洪宅',cat:'residential',status:'online',total:152,enc:131,path:'D:\\AOY工作数据\\PM数据\\项目档案\\翔安洪宅'},
+  {no:'18',name:'富贵门花园',cat:'landscape',status:'online',total:92,enc:56,path:'D:\\AOY工作数据\\PM数据\\项目档案\\富贵门花园'},
+  {no:'19',name:'贝果餐厅',cat:'interior',status:'online',total:62,enc:12,path:'D:\\AOY工作数据\\PM数据\\项目档案\\贝果餐厅'},
+  {no:'20',name:'赋莱尔托育园',cat:'edu',status:'online',total:110,enc:0,path:'D:\\AOY工作数据\\PM数据\\项目档案\\赋莱尔托育园'},
+  {no:'21',name:'赋莱尔花园及大厅',cat:'landscape',status:'online',total:734,enc:520,path:'D:\\AOY工作数据\\PM数据\\项目档案\\赋莱尔花园及大厅'},
+  {no:'22',name:'Ritazza咖啡厅',cat:'interior',status:'online',total:232,enc:124,path:'D:\\AOY工作数据\\PM数据\\项目档案\\连云港机场-Ritazza咖啡厅'},
+  {no:'23',name:'优迅芯片展厅',cat:'interior',status:'online',total:415,enc:234,path:'D:\\AOY工作数据\\PM数据\\项目档案\\优迅芯片展厅2'},
+  {no:'24',name:'厦门公安局',cat:'interior',status:'online',total:601,enc:574,path:'D:\\AOY工作数据\\PM数据\\项目档案\\厦门市公安局'},
+  {no:'25',name:'历家菜餐厅',cat:'interior',status:'online',total:716,enc:208,path:'D:\\AOY工作数据\\PM数据\\项目档案\\连云港机场-历家菜餐厅'},
+  {no:'26',name:'翔安洪府',cat:'residential',status:'online',total:42,enc:0,path:'D:\\AOY工作数据\\PM数据\\项目档案\\翔安洪府（洪宅）'},
+  {no:'27',name:'贝乐托育园',cat:'edu',status:'online',total:80,enc:0,path:'D:\\AOY工作数据\\PM数据\\项目档案\\贝乐托育园'},
+  {no:'28',name:'美食广场',cat:'interior',status:'online',total:978,enc:495,path:'D:\\AOY工作数据\\PM数据\\项目档案\\美食广场'},
+  {no:'29',name:'鸿信门头',cat:'interior',status:'online',total:64,enc:64,path:'D:\\AOY工作数据\\PM数据\\项目档案\\鸿信门头'},
+  // ——— 未上线项目 ———
+  {no:'A1',name:'鳌冠村',cat:'landscape',status:'offline',total:164,enc:0,path:'D:\\AOY工作数据\\PM数据\\项目档案\\鳌冠村\nD:\\项目文件汇总\\鳌冠村'},
+  {no:'A2',name:'山外山项目',cat:'landscape',status:'offline',total:115,enc:0,path:'D:\\AOY工作数据\\PM数据\\项目档案\\山外山项目'},
+  {no:'A3',name:'厦门银行展厅',cat:'interior',status:'offline',total:208,enc:0,path:'D:\\AOY工作数据\\PM数据\\项目档案\\厦门银行展厅'},
+  {no:'A4',name:'中国兰州牛肉拉面',cat:'interior',status:'offline',total:576,enc:0,path:'D:\\AOY工作数据\\PM数据\\项目档案\\中国兰州牛肉拉面'},
+  {no:'A5',name:'阳光花园',cat:'residential',status:'offline',total:341,enc:0,path:'D:\\AOY工作数据\\PM数据\\项目档案\\阳光花园'},
+  {no:'A6',name:'优迅办公室升级',cat:'interior',status:'offline',total:89,enc:0,path:'D:\\AOY工作数据\\PM数据\\项目档案\\优迅办公室升级'},
+  {no:'A7',name:'石狮纺织学院食堂',cat:'edu',status:'offline',total:213,enc:0,path:'D:\\AOY工作数据\\PM数据\\项目档案\\石狮纺织学院食堂'},
+  {no:'A8',name:'七与蒙幼儿园（启优教育）',cat:'edu',status:'offline',total:19,enc:19,path:'E:\\七与蒙\\0422'},
+  {no:'A9',name:'御食宫品牌设计',cat:'interior',status:'offline',total:76,enc:0,path:'D:\\AOY工作数据\\PM数据\\项目档案\\御食宫品牌设计'},
+  {no:'A10',name:'青岛好礼特产店',cat:'interior',status:'offline',total:26,enc:0,path:'D:\\AOY工作数据\\PM数据\\项目档案\\青岛好礼特产店\nD:\\项目文件汇总\\青岛特产'},
+  {no:'A11',name:'优迅科技展厅+户外广告',cat:'interior',status:'offline',total:108,enc:0,path:'D:\\AOY工作数据\\PM数据\\项目档案\\优迅科技展厅+户外广告'},
+  {no:'A12',name:'连云港机场-按摩椅店',cat:'interior',status:'offline',total:12,enc:2,path:'D:\\AOY工作数据\\PM数据\\项目档案\\连云港机场-按摩椅店'},
+  {no:'A13',name:'田园托育',cat:'edu',status:'offline',total:8,enc:0,path:'D:\\AOY工作数据\\PM数据\\项目档案\\田园托育'},
+];
+
+const catLabel = {interior:'室内',landscape:'景观',edu:'文教',residential:'住宅'};
+const catClass = {interior:'cat-interior',landscape:'cat-landscape',edu:'cat-edu',residential:'cat-residential'};
+
+const tb = document.getElementById('tb');
+
+let totalImgs = 0;
+data.forEach(d => { if(typeof d.total === 'number') totalImgs += d.total; });
+document.getElementById('img-total').textContent = totalImgs.toLocaleString() + '+';
+
+function render(filter) {
+  tb.innerHTML = '';
+  let onlineShown = false, offlineShown = false;
+  data.forEach(d => {
+    const showOnline = (filter === 'all' || filter === 'online' || filter === d.cat) && d.status === 'online';
+    const showOffline = (filter === 'all' || filter === 'offline' || filter === d.cat) && d.status === 'offline';
+    const show = showOnline || showOffline;
+
+    // Section headers
+    if(show && d.status === 'online' && !onlineShown) {
+      onlineShown = true;
+      const hr = document.createElement('tr');
+      hr.className = 'section-head';
+      hr.innerHTML = '<td colspan="6">✅ 已上线网站 · 29 个项目</td>';
+      tb.appendChild(hr);
+    }
+    if(show && d.status === 'offline' && !offlineShown) {
+      offlineShown = true;
+      const hr = document.createElement('tr');
+      hr.className = 'section-head';
+      hr.innerHTML = '<td colspan="6">📁 未上线 · 有文件存档</td>';
+      tb.appendChild(hr);
+    }
+
+    const tr = document.createElement('tr');
+    if(!show) tr.className = 'hidden';
+
+    const paths = d.path.split('\n').map(p => `<span style="display:block">${p}</span>`).join('');
+    const encStr = d.enc > 0 ? `<br><span class="enscape">Enscape ×${d.enc}</span>` : '';
+    const statusHTML = d.status === 'online'
+      ? '<span class="status"><span class="dot dot-online"></span>已上线</span>'
+      : d.status === 'removed'
+      ? '<span class="status"><span class="dot dot-removed"></span>已移除</span>'
+      : '<span class="status"><span class="dot dot-offline"></span>未上线</span>';
+
+    tr.innerHTML = `
+      <td class="num">${d.no}</td>
+      <td class="name">${d.name}</td>
+      <td><span class="cat ${catClass[d.cat]}">${catLabel[d.cat]}</span></td>
+      <td>${statusHTML}</td>
+      <td class="count">${typeof d.total === 'number' ? d.total+'张' : d.total}${encStr}</td>
+      <td class="path">${paths}</td>
+    `;
+    tb.appendChild(tr);
+  });
+}
+
+render('all');
+
+document.querySelectorAll('.f').forEach(btn => {
+  btn.addEventListener('click', () => {
+    document.querySelectorAll('.f').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    render(btn.dataset.f);
+  });
+});
+</script>
+</body>
+</html>

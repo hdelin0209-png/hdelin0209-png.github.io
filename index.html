@@ -1,0 +1,926 @@
+<!DOCTYPE html>
+<html lang="zh-Hans" translate="no">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="厦门傲元建筑装饰设计有限公司（AOY DESIGN）专注商业空间设计与商业景观。">
+  <title>AOY DESIGN</title>
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300&family=Noto+Serif+SC:wght@300;400&family=Inter:wght@300;400&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- ===== SIDEBAR NAV ===== -->
+  <aside class="sidebar" id="sidebar">
+    <a href="#hero" class="sidebar__logo">
+      <svg width="20" height="20" viewBox="0 0 36 36" fill="none">
+        <rect x="1" y="1" width="34" height="34" stroke="currentColor" stroke-width="1.4" fill="none"/>
+        <rect x="9" y="9" width="18" height="18" stroke="currentColor" stroke-width="1.4" fill="none" transform="rotate(45 18 18)"/>
+        <circle cx="18" cy="18" r="1.5" fill="currentColor"/>
+      </svg>
+      <span>AOY <em>Design</em></span>
+    </a>
+
+    <nav class="sidebar__nav">
+      <a href="#works">Works</a>
+      <a href="#services">Studio</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="sidebar__lang">
+      <span class="active">中</span><span>/</span><span>En</span>
+    </div>
+
+    <button class="sidebar__toggle" id="mobileToggle">
+      <span></span><span></span>
+    </button>
+  </aside>
+
+  <!-- ===== MAIN CONTENT ===== -->
+  <main class="main" id="main">
+
+    <!-- HERO -->
+    <section class="hero" id="hero">
+      <div class="hero__img" style="background-image:url(assets/projects/web/dongtian.jpg)"></div>
+      <div class="hero__text">
+        <p class="hero__eyebrow">空间设计 · 商业景观</p>
+        <h1 class="hero__title">AOY<br>DESIGN</h1>
+        <p class="hero__sub">厦门傲元建筑装饰设计</p>
+        <p class="hero__tag">创造具有商业价值的空间体验</p>
+        <a href="#works" class="hero__cta">探索项目 ↓</a>
+      </div>
+    </section>
+
+    <!-- WORKS -->
+    <section class="works" id="works">
+
+      <div class="works__bar">
+        <span class="works__label">Selected Works <em class="works__count">58</em></span>
+        <div class="works__filters">
+          <button class="f active" data-filter="all">All</button>
+          <button class="f" data-filter="interior">室内</button>
+          <button class="f" data-filter="landscape">景观</button>
+          <button class="f" data-filter="wenlu">文旅</button>
+          <button class="f" data-filter="education">文教</button>
+          <button class="f" data-filter="residence">住宅</button>
+        </div>
+      </div>
+
+      <div class="proj-list">
+
+        <article class="proj reveal" data-cat="interior" data-slug="dongtian">
+          <div class="proj__img-wrap">
+            <div class="proj__img" style="background-image:url(assets/projects/web/dongtian.jpg)"></div>
+          </div>
+          <div class="proj__meta">
+            <span class="proj__num">1</span>
+            <div class="proj__titles">
+              <h2 class="proj__name">洞天茶荟</h2>
+              <p class="proj__info">会所空间 · 厦门五缘湾</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="proj reveal" data-cat="wenlu" data-slug="qingyuan_minsu">
+          <div class="proj__img-wrap">
+            <div class="proj__img" style="background-image:url(assets/projects/web/qingyuan_minsu.jpg)"></div>
+          </div>
+          <div class="proj__meta">
+            <span class="proj__num">2</span>
+            <div class="proj__titles">
+              <h2 class="proj__name">广东黄花镇大塘面民宿</h2>
+              <p class="proj__info">文旅民宿 · 广东清远</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="proj reveal" data-cat="interior" data-slug="haoli">
+          <div class="proj__img-wrap">
+            <div class="proj__img" style="background-image:url(assets/projects/web/haoli.jpg)"></div>
+          </div>
+          <div class="proj__meta">
+            <span class="proj__num">3</span>
+            <div class="proj__titles">
+              <h2 class="proj__name">青岛好礼博物馆</h2>
+              <p class="proj__info">展示空间 · 青岛</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="proj reveal" data-cat="landscape" data-slug="tangdao613">
+          <div class="proj__img-wrap">
+            <div class="proj__img" style="background-image:url(assets/projects/web/tangdao613.jpg)"></div>
+          </div>
+          <div class="proj__meta">
+            <span class="proj__num">4</span>
+            <div class="proj__titles">
+              <h2 class="proj__name">唐道613 空中花园</h2>
+              <p class="proj__info">商业景观 · 福建邵安</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="proj reveal" data-cat="interior" data-slug="metaverse">
+          <div class="proj__img-wrap">
+            <div class="proj__img" style="background-image:url(assets/projects/web/metaverse.jpg);background-position:center 30%"></div>
+          </div>
+          <div class="proj__meta">
+            <span class="proj__num">5</span>
+            <div class="proj__titles">
+              <h2 class="proj__name">厦门智慧谷元宇宙展厅</h2>
+              <p class="proj__info">展厅空间 · 厦门</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="proj reveal" data-cat="landscape" data-slug="jfc">
+          <div class="proj__img-wrap">
+            <div class="proj__img" style="background-image:url(assets/projects/web/jfc.jpg)"></div>
+          </div>
+          <div class="proj__meta">
+            <span class="proj__num">6</span>
+            <div class="proj__titles">
+              <h2 class="proj__name">JFC 品尚中心夜经济</h2>
+              <p class="proj__info">商业景观 · 厦门会展北</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="proj reveal" data-cat="interior" data-slug="quzhu">
+          <div class="proj__img-wrap">
+            <div class="proj__img" style="background-image:url(assets/projects/web/quzhu.jpg?v=3)"></div>
+          </div>
+          <div class="proj__meta">
+            <span class="proj__num">7</span>
+            <div class="proj__titles">
+              <h2 class="proj__name">她趣办公空间</h2>
+              <p class="proj__info">办公空间 · 厦门</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="proj reveal" data-cat="interior" data-slug="youxun">
+          <div class="proj__img-wrap">
+            <div class="proj__img" style="background-image:url(assets/projects/web/youxun.jpg?v=2)"></div>
+          </div>
+          <div class="proj__meta">
+            <span class="proj__num">8</span>
+            <div class="proj__titles">
+              <h2 class="proj__name">优迅科技展厅</h2>
+              <p class="proj__info">展陈空间 · 厦门</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="proj reveal" data-cat="residence" data-slug="zhangfu">
+          <div class="proj__img-wrap">
+            <div class="proj__img" style="background-image:url(assets/projects/web/zhangfu.jpg?v=2)"></div>
+          </div>
+          <div class="proj__meta">
+            <span class="proj__num">9</span>
+            <div class="proj__titles">
+              <h2 class="proj__name">北京章府宅邸</h2>
+              <p class="proj__info">住宅空间 · 北京</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="proj reveal" data-cat="interior" data-slug="majijj">
+          <div class="proj__img-wrap">
+            <div class="proj__img" style="background-image:url(assets/projects/web/majijj.jpg)"></div>
+          </div>
+          <div class="proj__meta">
+            <span class="proj__num">10</span>
+            <div class="proj__titles">
+              <h2 class="proj__name">马记京京餐厅</h2>
+              <p class="proj__info">餐饮空间 · 北京</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="proj reveal" data-cat="residence" data-slug="hongzhai">
+          <div class="proj__img-wrap">
+            <div class="proj__img" style="background-image:url(assets/projects/web/hongzhai.jpg)"></div>
+          </div>
+          <div class="proj__meta">
+            <span class="proj__num">11</span>
+            <div class="proj__titles">
+              <h2 class="proj__name">翔安洪宅</h2>
+              <p class="proj__info">住宅空间 · 厦门翔安</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="proj reveal" data-cat="landscape" data-slug="fugui">
+          <div class="proj__img-wrap">
+            <div class="proj__img" style="background-image:url(assets/projects/web/fugui.jpg)"></div>
+          </div>
+          <div class="proj__meta">
+            <span class="proj__num">12</span>
+            <div class="proj__titles">
+              <h2 class="proj__name">富贵门花园</h2>
+              <p class="proj__info">景观设计 · 厦门</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="proj reveal" data-cat="interior" data-slug="beiguo">
+          <div class="proj__img-wrap">
+            <div class="proj__img" style="background-image:url(assets/projects/web/beiguo.jpg)"></div>
+          </div>
+          <div class="proj__meta">
+            <span class="proj__num">13</span>
+            <div class="proj__titles">
+              <h2 class="proj__name">贝果餐厅</h2>
+              <p class="proj__info">餐饮空间 · 厦门</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="proj reveal" data-cat="education" data-slug="fula_edu">
+          <div class="proj__img-wrap">
+            <div class="proj__img" style="background-image:url(assets/projects/web/fula_edu.jpg)"></div>
+          </div>
+          <div class="proj__meta">
+            <span class="proj__num">14</span>
+            <div class="proj__titles">
+              <h2 class="proj__name">赋莱尔托育园</h2>
+              <p class="proj__info">文教空间 · 厦门</p>
+            </div>
+          </div>
+        </article>
+
+        
+
+        
+
+        <article class="proj reveal" data-cat="interior" data-slug="youxun2">
+          <div class="proj__img-wrap">
+            <div class="proj__img" style="background-image:url(assets/projects/web/youxun2.jpg)"></div>
+          </div>
+          <div class="proj__meta">
+            <span class="proj__num">15</span>
+            <div class="proj__titles">
+              <h2 class="proj__name">优迅芯片展厅</h2>
+              <p class="proj__info">展陈空间 · 厦门</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="proj reveal" data-cat="interior" data-slug="gonganju">
+          <div class="proj__img-wrap">
+            <div class="proj__img" style="background-image:url(assets/projects/web/gonganju.jpg)"></div>
+          </div>
+          <div class="proj__meta">
+            <span class="proj__num">16</span>
+            <div class="proj__titles">
+              <h2 class="proj__name">厦门公安局警体中心</h2>
+              <p class="proj__info">公共空间 · 厦门</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="proj reveal" data-cat="interior" data-slug="lijiacai">
+          <div class="proj__img-wrap">
+            <div class="proj__img" style="background-image:url(assets/projects/web/lijiacai.jpg)"></div>
+          </div>
+          <div class="proj__meta">
+            <span class="proj__num">17</span>
+            <div class="proj__titles">
+              <h2 class="proj__name">历家菜机场餐厅</h2>
+              <p class="proj__info">餐饮空间 · 连云港机场</p>
+            </div>
+          </div>
+        </article>
+
+
+        <article class="proj reveal" data-cat="education" data-slug="beile">
+          <div class="proj__img-wrap">
+            <div class="proj__img" style="background-image:url(assets/projects/web/beile.jpg)"></div>
+          </div>
+          <div class="proj__meta">
+            <span class="proj__num">18</span>
+            <div class="proj__titles">
+              <h2 class="proj__name">贝乐托育园</h2>
+              <p class="proj__info">文教空间 · 厦门</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="proj reveal" data-cat="interior" data-slug="meishi">
+          <div class="proj__img-wrap">
+            <div class="proj__img" style="background-image:url(assets/projects/web/meishi.jpg)"></div>
+          </div>
+          <div class="proj__meta">
+            <span class="proj__num">19</span>
+            <div class="proj__titles">
+              <h2 class="proj__name">美食广场</h2>
+              <p class="proj__info">餐饮空间 · 厦门</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="proj reveal" data-cat="interior" data-slug="hongxin">
+          <div class="proj__img-wrap">
+            <div class="proj__img" style="background-image:url(assets/projects/web/hongxin.jpg)"></div>
+          </div>
+          <div class="proj__meta">
+            <span class="proj__num">20</span>
+            <div class="proj__titles">
+              <h2 class="proj__name">鸿信门头</h2>
+              <p class="proj__info">商业门头 · 厦门</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="proj reveal" data-cat="landscape" data-slug="aoyuan">
+          <div class="proj__img-wrap">
+            <div class="proj__img" style="background-image:url(assets/projects/web/aoyuan.jpg)"></div>
+          </div>
+          <div class="proj__meta">
+            <span class="proj__num">21</span>
+            <div class="proj__titles">
+              <h2 class="proj__name">鳌冠村落景观</h2>
+              <p class="proj__info">村落景观改造 · 厦门</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="proj reveal" data-cat="interior" data-slug="bank_xm">
+          <div class="proj__img-wrap">
+            <div class="proj__img" style="background-image:url(assets/projects/web/bank_xm.jpg)"></div>
+          </div>
+          <div class="proj__meta">
+            <span class="proj__num">22</span>
+            <div class="proj__titles">
+              <h2 class="proj__name">厦门银行展厅</h2>
+              <p class="proj__info">展示空间 · 厦门</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="proj reveal" data-cat="interior" data-slug="lanzhou">
+          <div class="proj__img-wrap">
+            <div class="proj__img" style="background-image:url(assets/projects/web/lanzhou.jpg?v=2)"></div>
+          </div>
+          <div class="proj__meta">
+            <span class="proj__num">23</span>
+            <div class="proj__titles">
+              <h2 class="proj__name">中国兰州牛肉拉面</h2>
+              <p class="proj__info">餐饮空间 · 连锁品牌</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="proj reveal" data-cat="residence" data-slug="sunshine">
+          <div class="proj__img-wrap">
+            <div class="proj__img" style="background-image:url(assets/projects/web/sunshine.jpg)"></div>
+          </div>
+          <div class="proj__meta">
+            <span class="proj__num">24</span>
+            <div class="proj__titles">
+              <h2 class="proj__name">阳光花园</h2>
+              <p class="proj__info">住宅景观 · 厦门</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="proj reveal" data-cat="interior" data-slug="yooxun_office">
+          <div class="proj__img-wrap">
+            <div class="proj__img" style="background-image:url(assets/projects/web/yooxun_office.jpg)"></div>
+          </div>
+          <div class="proj__meta">
+            <span class="proj__num">25</span>
+            <div class="proj__titles">
+              <h2 class="proj__name">优迅办公室升级</h2>
+              <p class="proj__info">办公空间 · 厦门</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="proj reveal" data-cat="education" data-slug="shishi_canteen">
+          <div class="proj__img-wrap">
+            <div class="proj__img" style="background-image:url(assets/projects/web/shishi_canteen.jpg)"></div>
+          </div>
+          <div class="proj__meta">
+            <span class="proj__num">26</span>
+            <div class="proj__titles">
+              <h2 class="proj__name">石狮纺织学院食堂</h2>
+              <p class="proj__info">文教空间 · 石狮</p>
+            </div>
+          </div>
+        </article>
+
+        
+
+        <article class="proj reveal" data-cat="interior" data-slug="tengda">
+          <div class="proj__img-wrap">
+            <div class="proj__img" style="background-image:url(assets/projects/web/tengda.jpg?v=2)"></div>
+          </div>
+          <div class="proj__meta">
+            <span class="proj__num">27</span>
+            <div class="proj__titles">
+              <h2 class="proj__name">腾达优膳观光厨房</h2>
+              <p class="proj__info">餐饮空间 · 上海</p>
+            </div>
+          </div>
+        </article>
+
+
+        <article class="proj reveal" data-cat="interior" data-slug="carrera">
+          <div class="proj__img-wrap">
+            <div class="proj__img" style="background-image:url(assets/projects/web/carrera.jpg)"></div>
+          </div>
+          <div class="proj__meta">
+            <span class="proj__num">28</span>
+            <div class="proj__titles">
+              <h2 class="proj__name">CARRERA</h2>
+              <p class="proj__info">商业空间 · 厦门</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="proj reveal" data-cat="interior" data-slug="winners">
+          <div class="proj__img-wrap">
+            <div class="proj__img" style="background-image:url(assets/projects/web/winners.jpg)"></div>
+          </div>
+          <div class="proj__meta">
+            <span class="proj__num">29</span>
+            <div class="proj__titles">
+              <h2 class="proj__name">WINNERS</h2>
+              <p class="proj__info">商业空间 · 厦门</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="proj reveal" data-cat="education" data-slug="benebaby">
+          <div class="proj__img-wrap">
+            <div class="proj__img" style="background-image:url(assets/projects/web/benebaby.jpg)"></div>
+          </div>
+          <div class="proj__meta">
+            <span class="proj__num">30</span>
+            <div class="proj__titles">
+              <h2 class="proj__name">BeneBaby 国际学院</h2>
+              <p class="proj__info">文教空间 · 厦门</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="proj reveal" data-cat="interior" data-slug="sami">
+          <div class="proj__img-wrap">
+            <div class="proj__img" style="background-image:url(assets/projects/web/sami.jpg)"></div>
+          </div>
+          <div class="proj__meta">
+            <span class="proj__num">31</span>
+            <div class="proj__titles">
+              <h2 class="proj__name">Sami</h2>
+              <p class="proj__info">商业空间 · 厦门</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="proj reveal" data-cat="landscape" data-slug="zhuoyue">
+          <div class="proj__img-wrap">
+            <div class="proj__img" style="background-image:url(assets/projects/web/zhuoyue.jpg)"></div>
+          </div>
+          <div class="proj__meta">
+            <span class="proj__num">32</span>
+            <div class="proj__titles">
+              <h2 class="proj__name">卓越花园</h2>
+              <p class="proj__info">景观设计 · 厦门</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="proj reveal" data-cat="interior" data-slug="gragta">
+          <div class="proj__img-wrap">
+            <div class="proj__img" style="background-image:url(assets/projects/web/gragta.jpg)"></div>
+          </div>
+          <div class="proj__meta">
+            <span class="proj__num">33</span>
+            <div class="proj__titles">
+              <h2 class="proj__name">GRAGTA</h2>
+              <p class="proj__info">商业空间 · 厦门</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="proj reveal" data-cat="interior" data-slug="fv_cafe">
+          <div class="proj__img-wrap">
+            <div class="proj__img" style="background-image:url(assets/projects/web/fv_cafe.jpg)"></div>
+          </div>
+          <div class="proj__meta">
+            <span class="proj__num">34</span>
+            <div class="proj__titles">
+              <h2 class="proj__name">FV 咖啡</h2>
+              <p class="proj__info">餐饮空间 · 厦门</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="proj reveal" data-cat="education" data-slug="ez_daycare">
+          <div class="proj__img-wrap">
+            <div class="proj__img" style="background-image:url(assets/projects/web/ez_daycare.jpg)"></div>
+          </div>
+          <div class="proj__meta">
+            <span class="proj__num">35</span>
+            <div class="proj__titles">
+              <h2 class="proj__name">EZ 托儿所</h2>
+              <p class="proj__info">文教空间 · 厦门</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="proj reveal" data-cat="wenlu" data-slug="mingyue_town">
+          <div class="proj__img-wrap">
+            <div class="proj__img" style="background-image:url(assets/projects/web/mingyue_town.jpg)"></div>
+          </div>
+          <div class="proj__meta">
+            <span class="proj__num">36</span>
+            <div class="proj__titles">
+              <h2 class="proj__name">闽越水镇</h2>
+              <p class="proj__info">文旅街区 · 建瓯</p>
+            </div>
+          </div>
+        </article>
+
+        
+
+        <article class="proj reveal" data-cat="wenlu" data-slug="harbin_comm">
+          <div class="proj__img-wrap">
+            <div class="proj__img" style="background-image:url(assets/projects/web/harbin_comm.jpg)"></div>
+          </div>
+          <div class="proj__meta">
+            <span class="proj__num">37</span>
+            <div class="proj__titles">
+              <h2 class="proj__name">哈尔滨站商业区</h2>
+              <p class="proj__info">商业空间 · 哈尔滨</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="proj reveal" data-cat="wenlu" data-slug="lemon_park">
+          <div class="proj__img-wrap">
+            <div class="proj__img" style="background-image:url(assets/projects/web/lemon_park.jpg)"></div>
+          </div>
+          <div class="proj__meta">
+            <span class="proj__num">38</span>
+            <div class="proj__titles">
+              <h2 class="proj__name">儿童文旅主题乐园</h2>
+              <p class="proj__info">文旅配套 · 户外游乐</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="proj reveal" data-cat="wenlu" data-slug="meifeng_plaza">
+          <div class="proj__img-wrap">
+            <div class="proj__img" style="background-image:url(assets/projects/web/meifeng_plaza.jpg)"></div>
+          </div>
+          <div class="proj__meta">
+            <span class="proj__num">39</span>
+            <div class="proj__titles">
+              <h2 class="proj__name">MEIFENG 创新里</h2>
+              <p class="proj__info">文旅商业景观 · 公共广场</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="proj reveal" data-cat="education" data-slug="fuleier_nursery">
+          <div class="proj__img-wrap">
+            <div class="proj__img" style="background-image:url(assets/projects/web/fuleier_nursery.jpg)"></div>
+          </div>
+          <div class="proj__meta">
+            <span class="proj__num">40</span>
+            <div class="proj__titles">
+              <h2 class="proj__name">赋来尔托育园</h2>
+              <p class="proj__info">文教空间 · 厦门</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="proj reveal" data-cat="wenlu" data-slug="pingtan_resort">
+          <div class="proj__img-wrap">
+            <div class="proj__img" style="background-image:url(assets/projects/web/pingtan_resort.jpg)"></div>
+          </div>
+          <div class="proj__meta">
+            <span class="proj__num">41</span>
+            <div class="proj__titles">
+              <h2 class="proj__name">平潭沙滩运动基地</h2>
+              <p class="proj__info">文旅景观 · 平潭</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="proj reveal" data-cat="wenlu" data-slug="sm_newyear">
+          <div class="proj__img-wrap">
+            <div class="proj__img" style="background-image:url(assets/projects/web/sm_newyear.jpg)"></div>
+          </div>
+          <div class="proj__meta">
+            <span class="proj__num">42</span>
+            <div class="proj__titles">
+              <h2 class="proj__name">SM商场·新年水晶球</h2>
+              <p class="proj__info">商业美陈 · 节庆布展</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="proj reveal" data-cat="wenlu" data-slug="rainbow_curtain">
+          <div class="proj__img-wrap">
+            <div class="proj__img" style="background-image:url(assets/projects/web/rainbow_curtain.jpg)"></div>
+          </div>
+          <div class="proj__meta">
+            <span class="proj__num">43</span>
+            <div class="proj__titles">
+              <h2 class="proj__name">彩色丝帘·商场装置</h2>
+              <p class="proj__info">商场装置艺术 · IP布展</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="proj reveal" data-cat="wenlu" data-slug="tang_town">
+          <div class="proj__img-wrap">
+            <div class="proj__img" style="background-image:url(assets/projects/web/tang_town.jpg)"></div>
+          </div>
+          <div class="proj__meta">
+            <span class="proj__num">44</span>
+            <div class="proj__titles">
+              <h2 class="proj__name">唐城613·IP雕塑装置</h2>
+              <p class="proj__info">商业景观 · IP雕塑</p>
+            </div>
+          </div>
+        </article>
+
+
+        <article class="proj reveal" data-cat="interior" data-slug="luxury_villa">
+          <div class="proj__img-wrap">
+            <div class="proj__img" style="background-image:url(assets/projects/web/luxury_villa.jpg)"></div>
+          </div>
+          <div class="proj__meta">
+            <span class="proj__num">45</span>
+            <div class="proj__titles">
+              <h2 class="proj__name">欧式豪宅方案</h2>
+              <p class="proj__info">室内设计 · 豪宅</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="proj reveal" data-cat="interior" data-slug="fashion_boutique">
+          <div class="proj__img-wrap">
+            <div class="proj__img" style="background-image:url(assets/projects/web/fashion_boutique.jpg);background-position:center top"></div>
+          </div>
+          <div class="proj__meta">
+            <span class="proj__num">46</span>
+            <div class="proj__titles">
+              <h2 class="proj__name">高端时装精品店</h2>
+              <p class="proj__info">商业空间 · 服装零售</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="proj reveal" data-cat="wenlu" data-slug="solar_system">
+          <div class="proj__img-wrap">
+            <div class="proj__img" style="background-image:url(assets/projects/web/solar_system.jpg)"></div>
+          </div>
+          <div class="proj__meta">
+            <span class="proj__num">47</span>
+            <div class="proj__titles">
+              <h2 class="proj__name">南益广场·太阳系主题</h2>
+              <p class="proj__info">商业美陈 · 节庆布展</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="proj reveal" data-cat="wenlu" data-slug="universe_plaza">
+          <div class="proj__img-wrap">
+            <div class="proj__img" style="background-image:url(assets/projects/web/universe_plaza.jpg)"></div>
+          </div>
+          <div class="proj__meta">
+            <span class="proj__num">48</span>
+            <div class="proj__titles">
+              <h2 class="proj__name">宇宙星球主题广场</h2>
+              <p class="proj__info">商业景观 · 概念方案</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="proj reveal" data-cat="wenlu" data-slug="rainbow_arch">
+          <div class="proj__img-wrap">
+            <div class="proj__img" style="background-image:url(assets/projects/web/rainbow_arch.jpg)"></div>
+          </div>
+          <div class="proj__meta">
+            <span class="proj__num">49</span>
+            <div class="proj__titles">
+              <h2 class="proj__name">彩虹光蘑菇·户外美陈</h2>
+              <p class="proj__info">商业美陈 · 户外装置</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="proj reveal" data-cat="wenlu" data-slug="dehua_hongqi">
+          <div class="proj__img-wrap">
+            <div class="proj__img" style="background-image:url(assets/projects/web/dehua_hongqi.jpg)"></div>
+          </div>
+          <div class="proj__meta">
+            <span class="proj__num">50</span>
+            <div class="proj__titles">
+              <h2 class="proj__name">德化红旗坊</h2>
+              <p class="proj__info">文旅街区 · 福建德化</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="proj reveal" data-cat="wenlu" data-slug="dehua_ceramics">
+          <div class="proj__img-wrap">
+            <div class="proj__img" style="background-image:url(assets/projects/web/dehua_ceramics.jpg)"></div>
+          </div>
+          <div class="proj__meta">
+            <span class="proj__num">51</span>
+            <div class="proj__titles">
+              <h2 class="proj__name">德化陶瓷小镇</h2>
+              <p class="proj__info">文旅规划 · 福建德化</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="proj reveal" data-cat="wenlu" data-slug="gaoming_renewal">
+          <div class="proj__img-wrap">
+            <div class="proj__img" style="background-image:url(assets/projects/web/gaoming_renewal.jpg)"></div>
+          </div>
+          <div class="proj__meta">
+            <span class="proj__num">52</span>
+            <div class="proj__titles">
+              <h2 class="proj__name">厦门高明工厂更新</h2>
+              <p class="proj__info">城市更新 · 厦门</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="proj reveal" data-cat="interior" data-slug="elevee">
+          <div class="proj__img-wrap">
+            <div class="proj__img" style="background-image:url(assets/projects/web/elevee.jpg)"></div>
+          </div>
+          <div class="proj__meta">
+            <span class="proj__num">53</span>
+            <div class="proj__titles">
+              <h2 class="proj__name">ELEVEE·以类</h2>
+              <p class="proj__info">精品空间 · 厦门</p>
+            </div>
+          </div>
+        </article>
+        <article class="proj reveal" data-cat="wenlu" data-slug="pingtan_film">
+          <div class="proj__img-wrap">
+            <div class="proj__img" style="background-image:url(assets/projects/web/pingtan_film.jpg)"></div>
+          </div>
+          <div class="proj__meta">
+            <span class="proj__num">54</span>
+            <div class="proj__titles">
+              <h2 class="proj__name">平潭竹屿湾影视小镇</h2>
+              <p class="proj__info">文旅景观 · 平潭</p>
+            </div>
+          </div>
+        </article>
+        <article class="proj reveal" data-cat="interior" data-slug="kaoya_stall">
+          <div class="proj__img-wrap">
+            <div class="proj__img" style="background-image:url(assets/projects/web/kaoya_stall.jpg)"></div>
+          </div>
+          <div class="proj__meta">
+            <span class="proj__num">55</span>
+            <div class="proj__titles">
+              <h2 class="proj__name">烤鸭档口</h2>
+              <p class="proj__info">餐饮空间 · 厦门</p>
+            </div>
+          </div>
+        </article>
+        <article class="proj reveal" data-cat="education" data-slug="tianyuan_kg">
+          <div class="proj__img-wrap">
+            <div class="proj__img" style="background-image:url(assets/projects/web/tianyuan_kg.jpg)"></div>
+          </div>
+          <div class="proj__meta">
+            <span class="proj__num">56</span>
+            <div class="proj__titles">
+              <h2 class="proj__name">田园幼儿园</h2>
+              <p class="proj__info">教育空间 · 厦门</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="proj reveal" data-cat="wenlu" data-slug="shanwaishan">
+          <div class="proj__img-wrap">
+            <div class="proj__img" style="background-image:url(assets/projects/web/shanwaishan.jpg)"></div>
+          </div>
+          <div class="proj__meta">
+            <span class="proj__num">57</span>
+            <div class="proj__titles">
+              <h2 class="proj__name">山外山文旅地标</h2>
+              <p class="proj__info">文旅景观 · 福建</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="proj reveal" data-cat="wenlu" data-slug="pingtan_beach">
+          <div class="proj__img-wrap">
+            <div class="proj__img" style="background-image:url(assets/projects/web/pingtan_beach.jpg)"></div>
+          </div>
+          <div class="proj__meta">
+            <span class="proj__num">58</span>
+            <div class="proj__titles">
+              <h2 class="proj__name">平潭沙滩运动公园</h2>
+              <p class="proj__info">文旅景观 · 平潭</p>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="services" id="services">
+      <div class="services__left reveal">
+        <p class="cap">Studio</p>
+        <h2>服务领域</h2>
+        <p class="services__desc">从空间规划到商业景观，<br>提供全周期设计与施工落地</p>
+      </div>
+      <div class="services__right">
+        <div class="svc reveal">
+          <span class="svc__n">01</span>
+          <div>
+            <h3><em>Commercial Space</em></h3>
+            <p>办公空间 · 商业店铺 · 私人会所 · 展陈空间 · 住宅空间 · 文教综合体 · 餐饮空间</p>
+          </div>
+        </div>
+        <div class="svc reveal">
+          <span class="svc__n">02</span>
+          <div>
+            <h3><em>Cultural Tourism &amp; Commercial District</em></h3>
+            <p>文旅街区规划 · 商业街区氛围设计 · 水镇 / 古街改造 · 度假区景观 · 商业美陈 · IP 主题布展</p>
+          </div>
+        </div>
+        <div class="svc reveal">
+          <span class="svc__n">03</span>
+          <div>
+            <h3><em>Full-Cycle Delivery</em></h3>
+            <p>概念方案 · 深化图纸 · 效果图呈现 · 施工图纸 · 现场管理 · 软装配置 · 竣工交付</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about" id="about">
+      <div class="about__img reveal">
+        <div class="about__img-inner" style="background-image:url(assets/projects/web/dongtian.jpg)"></div>
+      </div>
+      <div class="about__text reveal">
+        <p class="cap">About</p>
+        <h2>关于傲元</h2>
+        <p>厦门傲元建筑装饰设计有限公司（AOY DESIGN）专注于商业空间设计与商业景观领域，以创造具有商业价值的设计作品为己任。</p>
+        <p>在厦门、上海、福州、平潭、哈尔滨等城市完成逾 40 个精品项目，服务涵盖文旅街区、商业空间、品牌旗舰店、文教综合体、度假景观及住宅空间等。</p>
+        <div class="about__stats">
+          <div><strong>40<sup>+</sup></strong><span>完成项目</span></div>
+          <div><strong>8<sup>+</sup></strong><span>服务城市</span></div>
+          <div><strong>10<sup>+</sup></strong><span>年经验</span></div>
+        </div>
+        <div class="about__cities">
+          <span>厦门</span><span>上海</span><span>福州</span><span>平潭</span><span>哈尔滨</span><span>青岛</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact" id="contact">
+      <div class="contact__left reveal">
+        <p class="cap">Contact</p>
+        <h2>联系我们</h2>
+        <p class="contact__invite">期待与您共同<br>创造有价值的空间</p>
+      </div>
+      <div class="contact__right reveal">
+        <dl>
+          <dt>地址</dt><dd>厦门市湖里区联发文创口岸 409</dd>
+          <dt>电话</dt><dd><a href="tel:13074851302">130 7485 1302</a></dd>
+          <dt>邮箱</dt><dd><a href="mailto:121011988@qq.com">121011988@qq.com</a></dd>
+          <dt>微信</dt><dd>搜索同手机号</dd>
+        </dl>
+        <div class="contact__btns">
+          <a href="tel:13074851302" class="btn btn--gold">立即致电</a>
+          <a href="mailto:121011988@qq.com" class="btn btn--line">发送邮件</a>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <svg width="16" height="16" viewBox="0 0 36 36" fill="none">
+        <rect x="1" y="1" width="34" height="34" stroke="currentColor" stroke-width="1.4" fill="none"/>
+        <rect x="9" y="9" width="18" height="18" stroke="currentColor" stroke-width="1.4" fill="none" transform="rotate(45 18 18)"/>
+        <circle cx="18" cy="18" r="1.5" fill="currentColor"/>
+      </svg>
+      <span>AOY DESIGN</span>
+      <span class="footer__copy">© 2024 厦门傲元建筑装饰设计有限公司</span>
+    </footer>
+
+  </main>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
